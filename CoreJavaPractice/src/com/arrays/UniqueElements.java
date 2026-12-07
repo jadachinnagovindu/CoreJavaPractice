@@ -1,5 +1,7 @@
 package com.arrays;
 
+//find the Unique Elements
+
 public class UniqueElements {
 
 	public static void main(String[] args) {
