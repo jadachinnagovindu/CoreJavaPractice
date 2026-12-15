@@ -1,5 +1,8 @@
 package com.arrays;
 
+//Calculate the product of an array except for self.
+//Input: [1, 2, 3, 4]
+//Output: [24, 12, 8, 6]
 public class ProductOfArrayExceptself {
 
 	public static void main(String[] args) {
@@ -17,7 +20,7 @@ public class ProductOfArrayExceptself {
 				}
 			}
 
-			System.out.println(product);
+			System.out.print(product +" ");
 		}
 	}
 }
