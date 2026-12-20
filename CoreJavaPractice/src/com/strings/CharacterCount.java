@@ -1,5 +1,8 @@
 package com.strings;
 
+//Count how many times a specific character appears in a string.
+//Input: 'apple', target='p'
+//Output: 2
 public class CharacterCount {
 
 	public static void main(String[] args) {
