@@ -13,10 +13,11 @@ public class DBConnection {
 		try {
 			Class.forName("com.mysql.cj.jdbc.Driver");
 
-			con = DriverManager.getConnection("jdbc:mysql://localhost:3306/b78", "root", "root");
+			con = DriverManager
+					.getConnection("jdbc:mysql://localhost:3306/b78", "root", "root");
 
 		} catch (Exception e) {
-			e.printStackTrace();
+			 e.printStackTrace();
 		}
 
 		return con;
