@@ -5,7 +5,7 @@ import java.util.Scanner;
 import com.jdbc.da.JDBCMethods1;
 import com.jdbc.model.Employee;
 
-public class Main1 {
+public class JdbcConnection1 {
 
 	static JDBCMethods1 jdbc = new JDBCMethods1();
 	static Employee e1 = new Employee();

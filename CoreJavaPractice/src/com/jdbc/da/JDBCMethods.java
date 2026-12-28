@@ -9,7 +9,7 @@ import com.jdbc.utility.DBConnection;
 
 public class JDBCMethods {
 	static Student s = new Student();
-	Connection con = null;
+	static Connection con = null;
 
 	public void insert(Student s) {
 

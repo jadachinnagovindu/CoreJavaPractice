@@ -69,7 +69,7 @@ public class JDBCMethods1 {
 	public static void delete(Employee e1) {
 		try {
 			con = DBConnection1.getConnection();
-			PreparedStatement ps = con.prepareStatement("delete from employee where id=?");
+			PreparedStatement ps = con.prepareCall("delete from employee where id=?");
 			ps.setInt(1, e1.getEmpId());
 			int result = ps.executeUpdate();
 			if (result > 0) {
@@ -87,11 +87,12 @@ public class JDBCMethods1 {
 	public static void update(Employee e1) {
 		try {
 			con = DBConnection1.getConnection();
-			PreparedStatement ps = con.prepareStatement("update employee set name=? department=? salary=? where id=?");
-			ps.setInt(1, e1.getEmpId());
-			ps.setString(2, e1.getEmpName());
-			ps.setString(3, e1.getDepartment());
-			ps.setDouble(4, e1.getSalary());
+			PreparedStatement ps = con
+					.prepareStatement("UPDATE employee SET name=?, department=?, salary=? WHERE id=?");
+			ps.setString(1, e1.getEmpName());
+			ps.setString(2, e1.getDepartment());
+			ps.setDouble(3, e1.getSalary());
+			ps.setInt(4, e1.getEmpId());
 			int rows = ps.executeUpdate();
 			if (rows > 0) {
 				System.out.println(rows + "Employee Updated Successfully !");
